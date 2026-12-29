@@ -1,7 +1,7 @@
 # belge-isleme — Metin Çıkarma ve Kalite Ölçümü
 
 Konya Büyükşehir Belediyesi Yazılım Ekibi
-Geliştiriciler: SELMA BETÜL KOTUK & ÖMER ALİ ALKAN
+
 
 
 
